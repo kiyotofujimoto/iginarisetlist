@@ -1691,7 +1691,7 @@
       { "title": "この夏のヒロWin！", "note": "" },
       { "title": "デコ！", "note": "" },
       { "title": "わざとあざとエキスパート", "note": "" },
-      { "title": "Please♡かわいい", "note": "新曲" },
+      { "title": "Please♡かわいい", "note": "" },
       { "title": "さいしょのシングルです！", "note": "" },
       { "title": "うぢらとおめだづ", "note": "" },
       { "title": "Let’s シンガソング", "note": "" },
@@ -1710,6 +1710,20 @@
       { "title": "伊達サンバ", "note": "" },
       { "title": "STARDUST EVER", "note": "" },
       { "title": "永遠に∞", "note": "" }
+    ]
+  },
+    {
+    "id": "2026-12-24",
+    "date": "2026.12.24",
+    "slot": "",
+    "type": "フリイベ/リリイベ",
+    "tour": "",
+    "title": "Happy APPLE Holidaysクリスマス ファンミーティング",
+    "venue": "＜東京都＞ダイバーシティ東京 プラザ 2Fフェスティバル広場 ",
+    "setlist": [
+      { "title": "Let’s シンガソング", "note": "" },
+      { "title": "ウィンターのアゲアゲバッコーン！", "note": "" },
+      { "title": "STARDUST EVER", "note": "" }
     ]
   }
 ]
